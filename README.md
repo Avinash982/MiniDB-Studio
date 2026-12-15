@@ -1,4 +1,4 @@
-# MiniDB Studio 3.0v
+# MiniDB Studio 3.0
 React + FastAPI interface for the custom MiniDB v2 disk-resident B+ tree engine. Local single-process educational database.
 
 ## Run (two terminals)
